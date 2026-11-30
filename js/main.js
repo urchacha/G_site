@@ -70,8 +70,8 @@
     });
   }
 
-  // The bound elements are empty in the HTML, so nothing wrong is shown while
-  // loading. Repeat visitors get their cached copy at once; everyone then gets
+  // The bound elements hold a snapshot of the copy written by
+  // scripts/prerender.mjs (for search engines); render() replaces it. Repeat visitors get their cached copy at once; everyone then gets
   // the current copy from Supabase. If Supabase is unreachable, the cached copy
   // (or the built-in defaults) stays on screen.
   var hasCache = !!C.readCache();

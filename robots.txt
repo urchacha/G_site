@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://website.gpluskorea.kr/sitemap.xml
